@@ -101,6 +101,9 @@ public class ModBlocks {
     public static final Block CALCITE_WALL = registerBlock("calcite_wall", prop ->
             new WallBlock(prop.strength(1.5F).requiresCorrectToolForDrops()));
 
+    public static final Block PARTICLE_BLOCK = registerBlock("particle_blcok", prop ->
+            new Block(prop.strength(0.5F)));
+
     public static ResourceKey<Block> getRK(Block block) {
         return BuiltInRegistries.BLOCK.getResourceKey(block).get();
     }
@@ -153,6 +156,7 @@ public class ModBlocks {
             output.accept(CALCITE_SLAB);
             output.accept(CALCITE_WALL);
 
+            output.accept(PARTICLE_BLOCK);
         });
     }
 }

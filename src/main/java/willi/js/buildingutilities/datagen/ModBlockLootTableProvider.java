@@ -46,5 +46,7 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.CALCITE_WALL);
 
         add(ModBlocks.CALCITE_SLAB, this::createSlabItemTable);
+
+        dropSelf(ModBlocks.PARTICLE_BLOCK);
     }
 }

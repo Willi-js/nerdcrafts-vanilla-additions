@@ -34,10 +34,7 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.DIORITE_BRICK_SLAB))
                 .add(ModBlocks.getRK(ModBlocks.GRANITE_BRICK_SLAB))
                 .add(ModBlocks.getRK(ModBlocks.CALCITE_STAIRS))
-                .add(ModBlocks.getRK(ModBlocks.CALCITE_SLAB));
-
-
-
+                .add(ModBlocks.getRK(ModBlocks.PARTICLE_BLOCK));
 
         tag(BlockTags.STAIRS)
                 .add(ModBlocks.getRK(ModBlocks.ANDESITE_BRICK_STAIRS))

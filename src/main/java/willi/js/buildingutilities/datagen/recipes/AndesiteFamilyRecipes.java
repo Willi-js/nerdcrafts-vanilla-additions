@@ -34,8 +34,5 @@ public class AndesiteFamilyRecipes extends AbstractBlockFamilyRecipes {
 
         //smooth polished
         stonecutterFromBases(ModBlocks.SMOOTH_POLISHED_ANDESITE, removeFromFamily(andesiteFamily, ModBlocks.SMOOTH_POLISHED_ANDESITE));
-
-        // turn into tuff
-        smeltingResultFromBase(Items.TUFF, Items.ANDESITE);
     }
 }

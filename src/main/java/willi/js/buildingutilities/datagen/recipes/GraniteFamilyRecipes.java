@@ -1,7 +1,8 @@
 package willi.js.buildingutilities.datagen.recipes;
 
-import net.minecraft.core.HolderLookup;
-import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.advancements.Advancement;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
 import willi.js.buildingutilities.blocks.ModBlocks;
@@ -9,8 +10,8 @@ import willi.js.buildingutilities.blocks.ModBlocks;
 import java.util.List;
 
 public class GraniteFamilyRecipes extends AbstractBlockFamilyRecipes {
-    public GraniteFamilyRecipes(HolderLookup.Provider registries, RecipeOutput output) {
-        super(registries, output);
+    public GraniteFamilyRecipes(BootstrapContext<Recipe<?>> recipes, BootstrapContext<Advancement> advancements) {
+        super(recipes, advancements);
     }
 
     @Override

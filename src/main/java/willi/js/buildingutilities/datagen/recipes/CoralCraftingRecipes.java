@@ -1,15 +1,16 @@
 package willi.js.buildingutilities.datagen.recipes;
 
-import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.advancements.Advancement;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.Items;
 
 import static willi.js.buildingutilities.SirWilliJsBuildingUtilities.id;
 
 public class CoralCraftingRecipes extends AbstractBlockFamilyRecipes {
-    public CoralCraftingRecipes(HolderLookup.Provider registries, RecipeOutput output) {
-        super(registries, output);
+    public CoralCraftingRecipes(BootstrapContext<Recipe<?>> recipes, BootstrapContext<Advancement> advancements) {
+        super(recipes, advancements);
     }
 
     @Override

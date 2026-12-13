@@ -3,7 +3,9 @@ package willi.js.buildingutilities.datagen;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
-import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.advancements.Advancement;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.data.recipes.RecipeProvider;
 
 import willi.js.buildingutilities.datagen.recipes.*;
@@ -16,20 +18,20 @@ public class ModRecipeProvider extends FabricRecipeProvider {
     }
 
     @Override
-    protected RecipeProvider createRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
-        return new RecipeProvider(registries, output) {
+    protected RecipeProvider createRecipeProvider(HolderLookup.Provider registries, BootstrapContext<Recipe<?>> recipes, BootstrapContext<Advancement> advancements) {
+        return new RecipeProvider(recipes, advancements) {
             @Override
             public void buildRecipes() {
-                new AndesiteFamilyRecipes(registries, output).buildRecipes();
-                new DioriteFamilyRecipes(registries, output).buildRecipes();
-                new GraniteFamilyRecipes(registries, output).buildRecipes();
-                new TuffFamilyRecipes(registries, output).buildRecipes();
-                new BlackstoneFamilyRecipes(registries, output).buildRecipes();
-                new DeepslateFamilyRecipes(registries, output).buildRecipes();
-                new CoralCraftingRecipes(registries, output).buildRecipes();
-                new AmethystRecipes(registries, output).buildRecipes();
-                new BeeNestRecipe(registries, output).buildRecipes();
-                new CalciteFamilyRecipes(registries, output).buildRecipes();
+                new AndesiteFamilyRecipes(recipes, advancements).buildRecipes();
+                new DioriteFamilyRecipes(recipes, advancements).buildRecipes();
+                new GraniteFamilyRecipes(recipes, advancements).buildRecipes();
+                new TuffFamilyRecipes(recipes, advancements).buildRecipes();
+                new BlackstoneFamilyRecipes(recipes, advancements).buildRecipes();
+                new DeepslateFamilyRecipes(recipes, advancements).buildRecipes();
+                new CoralCraftingRecipes(recipes, advancements).buildRecipes();
+                new AmethystRecipes(recipes, advancements).buildRecipes();
+                new BeeNestRecipe(recipes, advancements).buildRecipes();
+                new CalciteFamilyRecipes(recipes, advancements).buildRecipes();
             }
         };
     }

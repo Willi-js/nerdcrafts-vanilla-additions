@@ -1,16 +1,17 @@
 package willi.js.buildingutilities.datagen.recipes;
 
-import net.minecraft.core.HolderLookup;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.world.level.ItemLike;
 
 import java.util.List;
 
 public abstract class AbstractBlockFamilyRecipes extends RecipeProvider {
-    public AbstractBlockFamilyRecipes(HolderLookup.Provider registries, RecipeOutput output) {
-        super(registries, output);
+    public AbstractBlockFamilyRecipes(BootstrapContext<Recipe<?>> recipes, BootstrapContext<Advancement> advancements) {
+        super(recipes, advancements);
     }
 
     protected void stonecutterFromBases(ItemLike result, List<? extends ItemLike> bases) {

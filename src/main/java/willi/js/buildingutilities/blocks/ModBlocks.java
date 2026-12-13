@@ -101,6 +101,7 @@ public class ModBlocks {
     public static final Block CALCITE_WALL = registerBlock("calcite_wall", prop ->
             new WallBlock(prop.strength(1.5F).requiresCorrectToolForDrops()));
 
+
     public static final Block PARTICLE_BLOCK = registerBlock("particle_blcok", prop ->
             new Block(prop.strength(0.5F)));
 

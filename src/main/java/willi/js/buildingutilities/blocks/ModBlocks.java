@@ -157,7 +157,7 @@ public class ModBlocks {
             output.accept(CALCITE_SLAB);
             output.accept(CALCITE_WALL);
 
-            //output.accept(PARTICLE_BLOCK);
+            output.accept(PARTICLE_BLOCK);
         });
     }
 }
